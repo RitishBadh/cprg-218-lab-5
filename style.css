@@ -1,0 +1,398 @@
+/* Bhadgrai Clothing — Global Styles */
+:root{
+  --bg:#000;
+  --fg:#fff;
+  --muted:#b3b3b3;
+  --accent:#e50914;
+  --card:#111;
+  --card-2:#151515;
+  --radius:16px;
+}
+
+/* Reset & base styles */
+*{box-sizing:border-box;}
+html {
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+}
+body{
+  margin:0;
+  font-family: "Mozilla Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-style:normal;
+  background:var(--bg);
+  color:var(--fg);
+  line-height:1.6;
+}
+
+.skip-link{
+  position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;
+}
+.skip-link:focus{
+  position:static;
+  width:auto;
+  height:auto;
+  padding:.5rem 1rem;
+  background:var(--accent);
+  color:#fff;
+}
+
+/* Navbar */
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 20px;
+  min-height: 70px;
+  background-color: var(--bg);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--fg);
+  font-weight: 600;
+  font-size: 1rem;
+  white-space: nowrap;
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  background: var(--card);
+  color: var(--accent);
+}
+
+.outfit-section {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #111;
+  color: white;
+}
+
+.outfit-section button {
+  background-color: #f0a500;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.outfit-section button:hover {
+  background-color: #d18f00;
+}
+
+#outfitContainer {
+  margin-top: 20px;
+}
+
+#outfitContainer img {
+  max-width: 100%;
+  height: 400px;
+  border-radius: 10px;
+}
+
+/* Hamburger styling */
+.hamburger {
+  background: none;
+  border: none;
+  color: var(--fg);
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: var(--bg);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    padding: 10px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  text-decoration:none;
+  color:var(--fg);
+  font-weight:700;
+}
+.brand img {
+  height:40px;
+  width:auto;
+}
+.brand span {
+  font-size:1.25rem;
+}
+
+
+
+/* Hero */
+.hero{
+  min-height:60vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:4rem 1rem;
+  background-image: url('Hoodie.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+.hero-small{min-height:40vh;}
+.hero h1{font-size:clamp(2rem,5vw,4rem);margin:.25rem 0;}
+.tagline{font-size:1.125rem;color:var(--muted);margin:.25rem 0 1.5rem;}
+
+/* Buttons */
+.btn, .btn.cta{
+  display:inline-block;
+  border:none;
+  background:var(--accent);
+  color:#fff;
+  padding:.75rem 1.25rem;
+  border-radius:999px;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+}
+.btn:hover, .btn:focus, .btn.cta:hover, .btn.cta:focus{
+  opacity:.9;
+  background:#ff1a1a;
+  transform:scale(1.05);
+}
+
+/* Sections */
+.section{
+  max-width:1100px;
+  margin:0 auto;
+  padding:3rem 1rem;
+}
+.section-title{
+  font-size:1.75rem;
+  margin:0 0 1.25rem;
+}
+
+/* Feature Grid */
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+}
+.feature-card{
+  background:var(--card);
+  padding:1.25rem;
+  border-radius:var(--radius);
+  border:1px solid #222;
+}
+.feature-card h3{margin-top:0;}
+
+/* Products */
+#products{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.product-viewer{
+  width:100%;
+  height:500px;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.product-viewer img{
+  max-width:100%;
+  height:auto;
+  border-radius:var(--radius);
+  border:1px solid #222;
+  background:#111;
+  display:block;
+}
+.thumbs{
+  display:flex;
+  gap:.75rem;
+  flex-wrap:wrap;
+}
+.thumbs .thumb{
+  background:transparent;
+  border:1px solid #222;
+  border-radius:12px;
+  padding:.25rem;
+  cursor:pointer;
+}
+.thumbs img{
+  margin-top: 50px;
+  width:300px;
+  height:auto;
+  border-radius:8px;
+  display:block;
+}
+
+/* Price calc */
+.price-calc{
+  margin-top:1.5rem;
+  background:var(--card-2);
+  padding:1rem;
+  border-radius:var(--radius);
+  border:1px solid #222;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1rem;
+  align-items:end;
+}
+.price-calc h3{grid-column:1/-1;margin:0 0 .5rem;}
+.price-calc label{display:block;font-weight:600;margin:.25rem 0;}
+.price-calc select,.price-calc input{
+  width:100%;
+  padding:.6rem;
+  border-radius:10px;
+  border:1px solid #333;
+  background:#0f0f0f;
+  color:var(--fg);
+}
+.price-display{
+  grid-column:1/-1;
+  font-size:1.25rem;
+  display:flex;
+  gap:.5rem;
+  align-items:center;
+}
+.muted{color:var(--muted);font-size:.9rem;}
+
+/* Embedded iframe */
+.embed-wrapper{
+  position:relative;
+  max-width:900px;
+  margin-inline:auto;
+}
+.embed-wrapper iframe{
+  width:100%;
+  height:480px;
+  border:0;
+  border-radius:16px;
+}
+
+/* Team grid */
+.mv{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1rem;
+}
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+}
+.team-member{
+  background:var(--card);
+  padding:1rem;
+  border-radius:var(--radius);
+  text-align:center;
+  border:1px solid #222;
+}
+.team-member img{
+  width:100%;
+  height:300px;
+  border-radius:12px;
+}
+
+/* Contact form */
+.contact form{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  background:var(--card-2);
+  padding:1rem;
+  border-radius:var(--radius);
+  border:1px solid #222;
+}
+.contact form label{font-weight:600;}
+.contact form input,.contact form textarea,.contact form select{
+  width:100%;
+  padding:.6rem;
+  border-radius:10px;
+  border:1px solid #333;
+  background:#0f0f0f;
+  color:var(--fg);
+}
+.contact form textarea{grid-column:1/-1;}
+.contact .social ul{list-style:disc;padding-left:1.25rem;}
+
+/* Footer */
+.site-footer{
+  border-top:1px solid #222;
+  margin-top:2rem;
+  background:#0a0a0a;
+}
+.footer-inner{
+  max-width:1100px;
+  margin:0 auto;
+  padding:1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.footer-inner a{
+  color:var(--muted);
+  text-decoration:none;
+}
+.footer-inner a:hover{
+  color:var(--fg);
+}
+.footer-inner nav a {
+  margin-right:20px;
+}
+.footer-inner nav a:last-child {
+  margin-right:0;
+}
+
+/* Responsive */
+@media (max-width:900px){
+  .feature-grid{grid-template-columns:1fr;}
+  .mv{grid-template-columns:1fr;}
+  .team-grid{grid-template-columns:1fr 1fr;}
+  .contact form{grid-template-columns:1fr;}
+  .embed-wrapper iframe{height:300px;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  .nav-links{
+    display:none;
+    flex-direction:column;
+    width:100%;
+    background:var(--bg);
+    margin-top:10px;
+    padding:10px;
+    border-radius:8px;
+  }
+  .nav-links.show{display:flex;}
+  .hero{
+    min-height:40vh;
+    padding:2rem 1rem;
+  }
+}

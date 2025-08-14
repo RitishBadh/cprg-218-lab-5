@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhadgrai Clothing — Born To Stand Out</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Mozilla+Headline:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Bhadgrai Clothing — bold streetwear that celebrates identity and culture.">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="gggg.png" alt="Bhadgrai Logo">
+        <span>Bhadgrai</span>
+      </a>
+
+
+      <button id="menuToggle" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+
+      <div id="navMenu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero" role="img" aria-label="Bhadgrai models wearing streetwear">
+      <div class="hero-content">
+        <h1>Bhadgrai Clothing</h1>
+        <p class="tagline">Wear Your Identity.</p>
+        <a class="btn cta" href="#products">Explore Drop</a>
+      </div>
+    </section>
+  </header>
+  <section class="outfit-section">
+    <h2>Random Outfit Inspiration</h2>
+    <p>Need style ideas? Click the button to get inspired!</p>
+
+    <button id="getOutfit" aria-label="Get a random outfit idea">Get Outfit Idea</button>
+
+    <div id="outfitContainer">
+      <img id="outfitImage" src="" alt="Random outfit inspiration" />
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="features section">
+      <h2 class="section-title">Why Bhadgrai?</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Bold Designs</h3>
+          <p>Statement pieces that celebrate culture and confidence.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Premium Fabrics</h3>
+          <p>Crafted for comfort, built to last.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Limited Drops</h3>
+          <p>Small-batch releases for true originals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="products" class="section products">
+
+      <h2 class="section-title align-left">Featured Products</h2>
+      <div class="product-viewer" aria-live="polite">
+        <img id="mainProductImage" src="Hoodie.jpg" alt="Main product preview" loading="lazy">
+      </div>
+
+      <div class="thumbs" role="list">
+        <button class="thumb" data-src="hoodie.jpg" aria-label="View Hoodie - Black">
+          <img src="hoodieee.jpg" alt="Hoodie - Black thumbnail" loading="lazy">
+        </button>
+        <button class="thumb" data-src="cap.jpg" aria-label="View T-Shirt - White">
+          <img src="cap.jpg" alt="T-Shirt - White thumbnail" loading="lazy">
+        </button>
+        <button class="thumb" data-src="t-shirt.jpg" aria-label="View Cap - Red">
+          <img src="t-shirt.jpg" alt="Cap - Red thumbnail" loading="lazy">
+        </button>
+      </div>
+
+      <div class="price-calc" aria-labelledby="calcTitle">
+        <h3 id="calcTitle">Price Calculator</h3>
+        <form id="calcForm">
+          <label for="product">Product</label>
+          <select id="product" name="product" required>
+            <option value="">Select</option>
+            <option value="hoodie">Hoodie</option>
+            <option value="tshirt">T‑Shirt</option>
+            <option value="cap">Cap</option>
+          </select>
+
+          <label for="size">Size</label>
+          <select id="size" name="size" required>
+            <option value="">Select</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+
+          <label for="qty">Quantity</label>
+          <input id="qty" name="qty" type="number" min="1" value="1" required>
+
+          <div class="price-display" aria-live="polite">
+            <span>Total:</span> <strong id="price">$0.00</strong>
+          </div>
+
+          <button type="submit" class="btn">Add to Cart</button>
+        </form>
+        <p id="calcNote" class="muted"></p>
+      </div>
+    </section>
+
+    <section class="media section">
+      <h2 class="section-title">Behind the Brand</h2>
+      <div class="embed-wrapper">
+        <iframe title="Bhadgrai lookbook video (placeholder)" width="560" height="315"
+          src="https://www.youtube.com/embed/3eHvRl84nag?si=Np1cY8H71lR0ED_j"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Bhadgrai Clothing</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

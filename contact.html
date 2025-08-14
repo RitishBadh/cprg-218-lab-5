@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Bhadgrai Clothing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Mozilla+Headline:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Get in touch with Bhadgrai Clothing.">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+   <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="gggg.png" alt="Bhadgrai Logo">
+        <span>Bhadgrai</span>
+      </a>
+
+
+      <button id="menuToggle" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+
+      <div id="navMenu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+
+    <section class="hero hero-small" role="img" aria-label="Get in touch with Bhadgrai">
+      <div class="hero-content">
+        <h1>Contact Us</h1>
+      </div>
+    </section>
+  </header>
+
+  <main id="main">
+    <section class="section contact">
+      <h2>We'd love to hear from you</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic" required>
+          <option value="">Select a topic</option>
+          <option value="orders">Orders</option>
+          <option value="collab">Collaboration</option>
+          <option value="support">Support</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" role="status" class="muted" aria-live="polite"></p>
+      </form>
+
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Bhadgrai Clothing</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
